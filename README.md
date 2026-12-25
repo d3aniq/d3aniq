@@ -8,7 +8,7 @@ BI developer and data engineer in Gothenburg, Sweden, working with Power BI and 
 
 #### 📊 [sweden-bi-job-market](https://github.com/d3aniq/sweden-bi-job-market)
 
-What do BI jobs in western Sweden ask for? All 7.7 million job ads in the Swedish Public Employment Service's Platsbanken from 2016 to 2026, in a medallion pipeline with dbt and DuckDB, answered in a Power BI report with the semantic model written as code (TMDL/PBIR), and 73 automated tests. Qlik has fallen from 22 to 7 percent of data ads, and the job board's own tagging never finds Databricks but counts therapy as dbt. Open data, rebuildable from source.
+What do BI jobs in western Sweden ask for? All 7.7 million job ads in the Swedish Public Employment Service's Platsbanken from 2016 to 2026, in a medallion pipeline with dbt and DuckDB, answered in a Power BI report with the semantic model written as code (TMDL/PBIR), and 73 automated tests that also run on synthetic data in GitHub Actions on every push. Qlik has fallen from 22 to 7 percent of data ads, and the job board's own tagging never finds Databricks but counts therapy as dbt. Open data, rebuildable from source.
 
 `dbt` `DuckDB` `Python` `Power BI` `DAX`
 
@@ -16,7 +16,7 @@ What do BI jobs in western Sweden ask for? All 7.7 million job ads in the Swedis
 
 #### ⚡ [sweden-power-lakehouse](https://github.com/d3aniq/sweden-power-lakehouse)
 
-Reconciles Svenska kraftnät's hourly electricity production with Statistics Sweden's monthly figures across bronze, silver and gold on Databricks, with dbt models and 29 automated tests. Three production types agree within 0.2 percent; solar and thermal deviate systematically, because the monthly statistics count production that never reaches the grid.
+Reconciles Svenska kraftnät's hourly electricity production with Statistics Sweden's monthly figures across bronze, silver and gold on Databricks, with dbt models and 29 automated tests that also run on synthetic data in local Spark on every push. Three production types agree within 0.2 percent; solar and thermal deviate systematically, because the monthly statistics count production that never reaches the grid.
 
 `Databricks` `PySpark` `Delta Lake` `dbt` `Unity Catalog`
 
@@ -57,7 +57,7 @@ Referee statistics for football, futsal, floorball and handball in Sweden and No
 
 `Deno Deploy` `Cloudflare` `JavaScript` `Tailwind CSS` `PWA`
 
-#### <img src="assets/fogizi.svg" width="24" height="24" align="top" alt=""> [FogiZi](https://fogizi.se/) · live
+#### <img src="assets/fogizi.svg" width="24" height="24" align="top" alt=""> [FogiZi](https://fogizi.se/) · live since November 2026
 
 Shows which open referee assignments in FOGIS and iBIS can be applied for without a clash, with match length per competition and travel time between venues, and applies for several at once. An application only counts as done once the federation's system confirms it, and passwords are never stored. Deno, 126 automated tests. Code available on request.
 
